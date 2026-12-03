@@ -1,0 +1,1614 @@
+DIVINE ORGANICS — COMPLETE WEBSITE MASTER CORRECTION, DEVELOPMENT & UPDATE PROMPT
+
+IMPORTANT INSTRUCTION
+
+You are working on the existing DIVINE ORGANICS website project.
+
+Do not rebuild the website from scratch. Do not unnecessarily replace its existing architecture, remove approved features, discard previously entered catalogue data, or redesign unrelated functionality.
+
+Your task is to carefully analyze the existing website project, its existing code, structure, database, components, design and features, and implement ALL corrections, improvements and requirements mentioned in this document.
+
+This document consolidates the previously approved requirements and all subsequent corrections.
+
+If a feature already exists, improve or correct it instead of unnecessarily creating a duplicate.
+
+If a feature is not yet implemented, implement it as described.
+
+Do not mark anything complete unless it has actually been implemented and tested.
+
+---
+
+SECTION 1 — BRAND IDENTITY AND WEBSITE PURPOSE
+
+Brand Name: DIVINE ORGANICS
+
+The website is a premium natural-products and Kashmiri-products e-commerce brand.
+
+The website must communicate:
+
+- Premium quality.
+- Authenticity.
+- Natural products.
+- Kashmir-inspired elegance.
+- Trustworthiness.
+- Premium retail presentation.
+- A clean and organized shopping experience.
+- Product-focused presentation.
+- Professional e-commerce functionality.
+
+The design should not look like an ordinary generic template.
+
+It must look like a premium natural-products brand, with a sophisticated, clean, warm, elegant and retail-ready visual identity.
+
+The website must be designed for Indian customers.
+
+Currency: INR (₹).
+
+Country: India.
+
+The entire website must be responsive and functional on mobile, tablet and desktop.
+
+---
+
+SECTION 2 — FINAL APPROVED WEBSITE COLOR SYSTEM
+
+The previously suggested color themes and palettes must be replaced with the following FINAL three-color system.
+
+Use ONLY these three colors as the core website UI color system.
+
+COLOR A — CREAM
+
+HEX: #F5E3D8
+
+This is the MAIN BACKGROUND COLOR of the website.
+
+Cream must occupy approximately 60% of the website's overall visual composition.
+
+Use Cream for:
+
+- The entire website background.
+- Homepage background.
+- Main section backgrounds.
+- Category pages.
+- Product listing pages.
+- Product detail page backgrounds.
+- Search pages.
+- Cart page.
+- Checkout page.
+- About page.
+- Contact page.
+- FAQ pages.
+- Policy pages.
+- General website content background.
+- Surrounding space between sections.
+- Background areas around product photos and videos.
+- General page layout areas.
+
+IMPORTANT:
+
+The entire website must have a consistent Cream background.
+
+Do not use white as the default website background.
+
+Do not use black or grey as an alternative main background.
+
+Cream must remain visually dominant throughout the website.
+
+COLOR B — FOREST GREEN
+
+HEX: #263D2B
+
+Forest Green must occupy approximately 30% of the visual composition.
+
+Use Forest Green for primary content surfaces.
+
+Use it for:
+
+- Product information cards.
+- Product card information sections below product photos.
+- Product name and price information areas.
+- Product video information sections.
+- Information areas below videos.
+- Best Sellers information areas.
+- All Products information areas.
+- Selected content panels.
+- Premium content cards.
+- Product highlights.
+- Featured product sections.
+- Product-related informational blocks.
+- Important content containers.
+- Certain product detail sections.
+- Premium content sections where a strong visual contrast is required.
+
+PRODUCT CARD RULE:
+
+Product images should be presented in a clean image area.
+
+The information section underneath the product image must use Forest Green.
+
+This Forest Green information area should contain:
+
+- Product name.
+- Price.
+- Weight or variant selection where applicable.
+- Short product information if required.
+- Relevant product labels.
+- Product-related information.
+
+Use readable text that contrasts appropriately against the Forest Green background.
+
+Do not use unrelated colors for product card information areas.
+
+COLOR C — NUT BROWN
+
+HEX: #A66A3F
+
+Nut Brown must occupy approximately 10% of the visual composition.
+
+Nut Brown is the primary color for navigation and interactive elements.
+
+Use it for:
+
+- Main navigation bar.
+- Navbar background.
+- Buy Now buttons.
+- Add to Cart buttons.
+- Shop Now buttons.
+- Checkout buttons.
+- Confirm Order buttons.
+- Load More buttons.
+- Interactive buttons.
+- Action buttons.
+- Menu icons.
+- Search icons.
+- Cart icons.
+- Wishlist icons.
+- Interactive arrows.
+- Clickable controls.
+- Important clickable links.
+- Navigation controls.
+- Interactive category controls where appropriate.
+- Primary CTAs.
+- Floating navigation controls where appropriate.
+
+NAVIGATION BAR:
+
+The navigation bar must use Nut Brown (#A66A3F) as its background.
+
+This is a mandatory design rule.
+
+Do not use Forest Green as the main navigation background.
+
+Do not use an alternative navbar color.
+
+COLOR DISTRIBUTION
+
+Maintain the visual balance:
+
+- 60% Cream (#F5E3D8).
+- 30% Forest Green (#263D2B).
+- 10% Nut Brown (#A66A3F).
+
+These percentages are visual guidelines for overall composition, not a requirement to calculate exact pixel ratios.
+
+STRICT COLOR RULES
+
+Do not introduce a separate theme using:
+
+- White.
+- Black.
+- Grey.
+- Blue.
+- Purple.
+- Bright red.
+- Bright yellow.
+- Gold as an independent UI accent.
+- Other unrelated accent colors.
+
+Text, borders, icons and controls may use appropriately contrasting treatments derived from these three colors where necessary for readability.
+
+Product photos and uploaded videos must retain their original natural colors. The website color rules must not alter the actual product photographs.
+
+---
+
+SECTION 3 — WEBSITE STRUCTURE AND HOMEPAGE LAYOUT
+
+Maintain and improve the existing homepage.
+
+The homepage must have a carefully organized vertical structure.
+
+3.1 ANNOUNCEMENT BAR
+
+At the top of the homepage, include a slim announcement strip.
+
+It should contain short promotional or brand-related messages such as:
+
+- Pan India Delivery.
+- Premium Quality.
+- Carefully Selected Products.
+- Kashmir-inspired Products.
+- Secure Shopping.
+
+Messages should be editable through the Admin Dashboard.
+
+If multiple messages are configured, use a smooth continuous marquee or controlled rotating announcement.
+
+Do not make the announcement strip excessively large.
+
+It should be elegant, clean, premium and mobile-friendly.
+
+The announcement bar must follow the final three-color system.
+
+3.2 MAIN NAVIGATION BAR
+
+The main navigation bar must use Nut Brown (#A66A3F).
+
+It must contain:
+
+- Hamburger menu.
+- Brand logo.
+- Compact brand identity.
+- Search icon.
+- Wishlist icon where applicable.
+- Shopping cart icon.
+
+The logo must be displayed correctly without distortion.
+
+Navigation icons must remain clearly visible against the Nut Brown background.
+
+The navigation bar must be responsive.
+
+On mobile, the elements must fit properly without crowding.
+
+The main navigation must remain visually consistent across all pages.
+
+3.3 CATEGORY CAROUSEL
+
+Immediately below the main navigation bar, display a circular category carousel.
+
+This category carousel must:
+
+- Show approximately five categories at a time on desktop where space allows.
+- Be horizontally scrollable.
+- Support smooth movement.
+- Support mobile swipe.
+- Maintain consistent circular image dimensions.
+- Use category images managed through the Admin Dashboard.
+- Display category names clearly.
+- Link to the appropriate category listing page.
+
+The category carousel must remain directly below the navigation bar.
+
+Do not move it to an unrelated position on the homepage.
+
+The surrounding background must be Cream.
+
+Interactive controls must use Nut Brown.
+
+3.4 HERO SLIDER — FINAL CORRECTED VERSION
+
+The hero slider must contain EXACTLY:
+
+- 4 videos.
+- 4 images.
+
+The total number of hero media items must be eight.
+
+The order is strictly defined:
+
+1. Video 1.
+2. Video 2.
+3. Video 3.
+4. Video 4.
+5. Image 1.
+6. Image 2.
+7. Image 3.
+8. Image 4.
+
+Then repeat from Video 1.
+
+Videos must always appear before the images.
+
+Do not use five videos.
+
+Do not use five images.
+
+Do not duplicate videos or images to fill the slider.
+
+The user will provide the exact four videos and four images.
+
+HERO SLIDER FUNCTIONALITY
+
+The hero slider must support:
+
+- Smooth transitions.
+- Elegant fade or premium transition effects.
+- Automatic playback of the sequence.
+- Approximately 3–4 seconds per slide, adjustable.
+- Manual navigation.
+- Swipe navigation on mobile.
+- Responsive sizing.
+- Appropriate media cropping.
+- Mobile optimization.
+- Desktop optimization.
+- Proper loading and performance.
+- No autoplay audio.
+- Accessible controls.
+
+Do not unnecessarily cover hero videos with overlays.
+
+Do not distort the original media.
+
+The hero slider must look premium and clean.
+
+ADMIN MEDIA MANAGEMENT
+
+Admin must be able to manage the hero media.
+
+The system must allow:
+
+- Uploading videos.
+- Uploading images.
+- Previewing media.
+- Removing media.
+- Replacing media.
+- Rearranging media where appropriate.
+
+The system must validate the exact hero configuration.
+
+It must ensure:
+
+- Four video slots.
+- Four image slots.
+- Videos first.
+- Images second.
+- Correct sequence.
+- No unintended duplicates.
+
+If the configuration is incomplete, flag the missing media instead of silently duplicating assets.
+
+3.5 BRAND INTRODUCTION SECTION
+
+Below the hero slider, include a short brand introduction.
+
+The introduction should be approximately two to three lines.
+
+It should communicate the brand's premium natural-products identity.
+
+Do not use overly long paragraphs.
+
+The section must look elegant and clean.
+
+Use Cream as the background.
+
+Use Forest Green or appropriately contrasting text treatments where needed.
+
+The text must be editable in the Admin Dashboard.
+
+3.6 KASHMIR COLLAGE SECTION
+
+Create a visually premium Kashmir-inspired collage section.
+
+Use four images supplied by the user.
+
+The layout should use a balanced 2x2 image collage where appropriate.
+
+The collage should be:
+
+- Responsive.
+- Premium.
+- Clean.
+- Natural.
+- Well spaced.
+- Mobile-friendly.
+
+Include a short brand-related text section alongside or below the collage, depending on the responsive layout.
+
+Do not invent claims about product origins, sourcing, certification or manufacturing.
+
+Only use verified information supplied by the user.
+
+3.7 SHOP BY CATEGORY SECTION
+
+Create a Shop by Category section.
+
+The initial homepage category presentation should show approximately six categories.
+
+If there are more categories, include a Load More option where appropriate.
+
+If the category count is configured to eight or more, allow additional categories to be revealed without making the homepage unnecessarily long.
+
+Categories must be dynamically managed.
+
+Each category must have:
+
+- Category name.
+- Category image.
+- Category URL or internal route.
+- Category description if supplied.
+- Active/inactive status.
+- Display order.
+
+Clicking a category must open the correct category listing page.
+
+The design must follow the three-color system.
+
+3.8 PROMOTIONAL BANNER
+
+Maintain a promotional banner section.
+
+The promotional banner must be editable through the Admin Dashboard.
+
+Admin must be able to:
+
+- Change promotional text.
+- Upload or replace the banner image.
+- Change the banner destination.
+- Activate or deactivate the banner.
+
+The promotional banner must remain responsive.
+
+Do not hardcode promotions permanently.
+
+3.9 BEST SELLERS SECTION
+
+Create or maintain the Best Sellers section.
+
+Initially, show approximately six products.
+
+The initial featured products may include the existing products associated with the user-provided catalogue and media, such as:
+
+- Honey.
+- Walnut Giri.
+- Saffron.
+- Cardamom.
+- Almonds.
+- Kaju.
+
+These are examples of initial featured products from the existing project context, not permission to invent product details, prices, variants or stock.
+
+The final product list must be managed by the Admin Dashboard.
+
+Product cards must:
+
+- Use correct product photos.
+- Use correct SKU associations.
+- Use Forest Green information sections.
+- Show verified prices.
+- Show weight or variant information where applicable.
+- Have Nut Brown interactive buttons.
+
+If additional products are available, provide Load More where appropriate.
+
+Initially show six products, then allow approximately four to five additional products to be loaded at a time, depending on the existing approved design.
+
+Do not duplicate product records.
+
+3.10 ALL PRODUCTS SECTION
+
+Maintain the All Products section.
+
+Initially show approximately six products.
+
+Allow Load More functionality, loading approximately eight additional products per interaction where appropriate.
+
+The All Products section must support:
+
+- Category filtering.
+- Price filtering.
+- Availability filtering.
+- Sorting.
+- Default sorting.
+- Price low to high.
+- Price high to low.
+- Newest products where data exists.
+- Load More.
+- Responsive product grid.
+
+Products must be dynamically retrieved from the catalogue.
+
+Do not hardcode product cards as permanent frontend content.
+
+Do not mix product images or descriptions.
+
+3.11 CUSTOMER REVIEWS
+
+Maintain the Customer Reviews section.
+
+Reviews must be:
+
+- Genuine.
+- Customer-submitted or appropriately sourced.
+- Admin-approved before publication.
+- Editable or removable through the Admin Dashboard.
+
+Do not fabricate customer reviews.
+
+Do not generate fake names, ratings, testimonial text or review counts.
+
+The review section may use a carousel.
+
+The layout must follow the final color system.
+
+3.12 VIDEO SHOWCASE
+
+Maintain a separate video showcase section.
+
+Use video media supplied by the user.
+
+The Admin Dashboard must allow the video to be changed or replaced.
+
+The section must:
+
+- Be responsive.
+- Be mobile-friendly.
+- Use optimized video loading.
+- Avoid unnecessary overlays.
+- Use Cream as the background.
+- Use Forest Green for associated information areas.
+- Use Nut Brown for controls and interactive elements.
+
+3.13 HOMEPAGE FOOTER
+
+Create or maintain a premium footer.
+
+The footer must contain relevant information such as:
+
+- Brand identity.
+- Contact information.
+- WhatsApp.
+- Instagram.
+- Facebook.
+- Website navigation links.
+- Categories.
+- About Us.
+- FAQs.
+- Policies.
+- Terms.
+- Contact.
+- Product-related links.
+
+The footer may also contain selected media such as:
+
+- Kashmir-related image.
+- Two product photos.
+- Additional video where appropriate.
+
+The footer must not become overcrowded.
+
+Use the final three-color system.
+
+Do not introduce a new footer theme.
+
+---
+
+SECTION 4 — PRODUCT CATALOGUE AND PRODUCT DATA
+
+The website must support a scalable product catalogue.
+
+The initial catalogue may contain approximately 90 products, based on the existing project and user-provided catalogue.
+
+The architecture must support additional products without needing to redesign the website.
+
+4.1 PRODUCT RECORD STRUCTURE
+
+Every product must have an individual record containing:
+
+- Product ID.
+- Product name.
+- SKU.
+- Category.
+- Product description.
+- Product highlights.
+- Product photos.
+- Product videos if available.
+- Weight variants.
+- Prices.
+- Inventory.
+- Availability.
+- Product status.
+- Best Seller status.
+- Created date.
+- Updated date.
+
+Use SKU as the principal product-mapping reference.
+
+Example SKU formats may follow category prefixes, such as:
+
+- DRY-KAJ-001.
+- DRY-BAD-002.
+- SPC-HAL-001.
+- HNY-ACA-001.
+
+These are illustrative formats. Do not assign incorrect SKUs to existing products.
+
+Maintain the existing catalogue's verified SKU structure wherever it already exists.
+
+4.2 SKU INTEGRITY
+
+Every product must remain associated with its own SKU.
+
+The following must never be mixed between products:
+
+- Product photographs.
+- Product videos.
+- Product names.
+- Product descriptions.
+- Prices.
+- Weight variants.
+- Stock.
+- Source files.
+
+If a product's identity is uncertain, do not automatically associate the content.
+
+Flag the product for manual verification.
+
+4.3 PRODUCT IMAGE SLOTS
+
+Each product detail page should support five image slots.
+
+Use the following intended slots:
+
+1. IMG-RAW-01.
+2. IMG-RAW-02.
+3. IMG-RAW-03.
+4. IMG-JAR-01.
+5. IMG-PACK-01.
+
+The fifth slot may be flexible depending on the actual supplied packaging.
+
+If a jar image is not available, use an appropriate existing product image only if it is verified to belong to that product.
+
+Do not fabricate a packaging photograph.
+
+If an image is missing, use a neutral placeholder or leave the slot unfilled rather than inserting another product's photo.
+
+Product gallery images must remain correctly associated with the product SKU.
+
+4.4 PRODUCT DESCRIPTIONS
+
+Product descriptions must be specific to the correct product.
+
+Descriptions may include:
+
+- Product characteristics.
+- Product appearance.
+- General usage information.
+- Ingredients where verified.
+- Origin where verified.
+- Product highlights.
+- Packaging details where verified.
+
+Do not invent:
+
+- Product origin.
+- Certifications.
+- Organic certification.
+- Medical benefits.
+- Clinical benefits.
+- Manufacturing claims.
+- Nutritional data.
+- Product ingredients.
+- Unsupported quality claims.
+
+Use truthful, original product content.
+
+If product information is unavailable, flag it for review rather than inventing it.
+
+---
+
+SECTION 5 — PRODUCT WEIGHTS, VARIANTS AND PRICE MANAGEMENT
+
+The catalogue must support multiple weight variants for a single product.
+
+For example, a product may have multiple selectable weights, depending on the actual catalogue.
+
+Each variant must have its own:
+
+- Variant ID.
+- SKU or variant reference.
+- Weight.
+- Price.
+- Stock.
+- Availability.
+
+The product page must allow customers to select the appropriate weight.
+
+When the customer changes the weight, the displayed price must update to the correct price for that specific variant.
+
+Do not show a price belonging to another weight.
+
+Do not use a generic price for all variants unless that is the verified pricing configuration.
+
+---
+
+SECTION 6 — AI-ASSISTED PRICE, WEIGHT AND PRODUCT SOURCE VERIFICATION
+
+Implement an AI-assisted workflow to help the admin manage product pricing and weight data.
+
+The admin may provide:
+
+- Product photographs.
+- Product videos.
+- Screenshots.
+- PDFs.
+- Excel files.
+- CSV files.
+- Price documents.
+- Spreadsheets.
+- Other product-related documents.
+
+The system should attempt to identify the product, SKU, weight and price from the supplied material.
+
+AI must assist with identification and extraction.
+
+AI must not be treated as an infallible source.
+
+6.1 PRODUCT IDENTIFICATION
+
+When a file is uploaded:
+
+1. Analyze the uploaded material.
+2. Identify the product name where possible.
+3. Match the product against the existing catalogue.
+4. Identify the corresponding SKU.
+5. Identify the weight or variant.
+6. Extract the price.
+7. Identify the source file.
+8. Cross-check the information against existing catalogue data.
+9. Detect possible conflicts.
+10. Flag uncertain information.
+
+If a file contains multiple products, each product must be identified and processed separately.
+
+Do not assign the same extracted information to multiple products without confirmation.
+
+6.2 WEIGHT IDENTIFICATION
+
+The system must identify the exact weight shown in the source.
+
+It must distinguish between variants such as:
+
+- 100 g.
+- 250 g.
+- 500 g.
+- 1 kg.
+
+These are illustrative weights, not a requirement that every product use them.
+
+The actual weight must be taken from the verified source.
+
+Do not guess a weight based on the product's image or name.
+
+6.3 PRICE EXTRACTION
+
+Extract the price from the relevant source.
+
+The system must identify:
+
+- Product.
+- SKU.
+- Weight.
+- Price.
+- Source.
+
+The system must not incorrectly associate the price of one weight with another weight.
+
+6.4 CROSS-VERIFICATION
+
+The system must compare extracted information with:
+
+- Existing catalogue data.
+- Existing variant data.
+- Previously approved prices.
+- Other relevant supplied sources where available.
+
+If a conflict exists, flag it.
+
+Do not silently overwrite a price.
+
+Do not publish an uncertain price.
+
+6.5 MANUAL VERIFICATION
+
+Require manual review whenever:
+
+- Product identity is uncertain.
+- SKU is uncertain.
+- Weight is unreadable.
+- Price is unreadable.
+- Sources conflict.
+- Duplicate records are detected.
+- Extraction confidence is insufficient.
+- Product-to-source mapping is ambiguous.
+
+The admin must be able to correct the extracted information manually.
+
+6.6 PRICE APPROVAL
+
+The workflow must include:
+
+1. Upload.
+2. Analysis.
+3. Product identification.
+4. SKU identification.
+5. Weight identification.
+6. Price extraction.
+7. Cross-verification.
+8. Conflict detection.
+9. Manual verification if necessary.
+10. Admin approval.
+11. Publishing.
+
+Never automatically publish an unverified price.
+
+6.7 PRICE AUDIT TRAIL
+
+Maintain a price history.
+
+Each price change must record:
+
+- Product.
+- SKU.
+- Variant.
+- Weight.
+- Previous price.
+- New price.
+- Source.
+- Approval status.
+- Admin responsible.
+- Date and time.
+
+The admin must be able to review previous prices and approved changes.
+
+6.8 PRICE VERIFICATION DASHBOARD
+
+Create or maintain an admin dashboard with the following statuses:
+
+- Pending Analysis.
+- Product Identified.
+- Weight Identified.
+- Price Extracted.
+- Cross-Verification Pending.
+- Conflict Detected.
+- Manual Verification Required.
+- Verified.
+- Approved for Publishing.
+- Published.
+
+Admin must be able to:
+
+- View uploaded sources.
+- Preview files.
+- Review extracted data.
+- Compare existing and proposed prices.
+- Review SKU.
+- Review weight.
+- Approve.
+- Reject.
+- Correct manually.
+- View history.
+
+6.9 CART AND CHECKOUT PRICE VALIDATION
+
+Prices must be validated server-side.
+
+Do not rely only on frontend prices.
+
+At checkout:
+
+- Validate the product.
+- Validate the SKU.
+- Validate the selected variant.
+- Validate the weight.
+- Validate the current approved price.
+- Validate stock where applicable.
+
+If the price has changed, the customer must see the updated price before placing the order.
+
+Unverified prices must never be used for checkout.
+
+---
+
+SECTION 7 — PRODUCT DETAIL PAGE
+
+Every product must have an individual product detail page.
+
+The product page must contain:
+
+- Product name.
+- Product gallery.
+- Product description.
+- Product highlights.
+- Verified product information.
+- Weight selector.
+- Price.
+- Availability.
+- Add to Cart.
+- Buy Now.
+- Relevant product information.
+- Related products where appropriate.
+- Customer reviews where available.
+
+The product gallery must use the correct product images.
+
+The weight selector must update the price.
+
+The product page must not show fabricated data.
+
+7.1 PRODUCT PAGE DESIGN
+
+Use:
+
+- Cream background.
+- Clean product gallery.
+- Forest Green content surfaces where appropriate.
+- Nut Brown buttons.
+- Consistent spacing.
+- Responsive layout.
+- Premium presentation.
+
+Do not unnecessarily clutter the product page.
+
+Do not introduce another color theme.
+
+7.2 ADD TO CART
+
+The Add to Cart button must function properly.
+
+When clicked:
+
+- Add the selected product.
+- Add the selected weight.
+- Add the verified price reference.
+- Add quantity.
+- Maintain product-specific data.
+- Update the cart.
+
+The cart must preserve the selected variant.
+
+7.3 BUY NOW
+
+Buy Now must initiate the purchase flow for the selected product and variant.
+
+It must preserve:
+
+- Product name.
+- SKU.
+- Weight.
+- Quantity.
+- Verified price.
+
+It must not switch the customer to another product or variant.
+
+---
+
+SECTION 8 — CART AND ORDER CHECKOUT
+
+Create or maintain a functional cart and checkout system.
+
+The cart must show:
+
+- Product image.
+- Product name.
+- SKU where appropriate.
+- Selected weight.
+- Quantity.
+- Price.
+- Subtotal.
+- Total.
+- Remove item.
+- Update quantity.
+
+Cart data must remain correctly associated with the product and variant.
+
+8.1 CHECKOUT FORM
+
+Collect the following customer information:
+
+- Customer name.
+- Mobile number.
+- Full address.
+- City.
+- State.
+- PIN code.
+
+The checkout must show:
+
+- Product summary.
+- Selected weights.
+- Quantities.
+- Prices.
+- Total.
+
+Do not collect unnecessary personal information.
+
+8.2 WHATSAPP ORDER FUNCTIONALITY
+
+The order button must initiate a WhatsApp order flow.
+
+The WhatsApp destination number must be:
+
++91 7006804849.
+
+The message must contain the complete selected order information, including:
+
+- Customer name.
+- Customer mobile.
+- Delivery address.
+- City.
+- State.
+- PIN code.
+- Product names.
+- Product SKUs where appropriate.
+- Selected weights.
+- Quantities.
+- Prices.
+- Total order amount.
+
+The WhatsApp message must be prepared with the complete order information.
+
+The customer must be able to review and send the message.
+
+Do not falsely claim that the message has automatically been sent.
+
+WhatsApp integration must use a proper WhatsApp link or supported integration.
+
+---
+
+SECTION 9 — WISHLIST, SEARCH AND MOBILE NAVIGATION
+
+Maintain the approved wishlist and search functionality.
+
+9.1 WISHLIST
+
+Maintain the existing wishlist functionality wherever it is already part of the approved design.
+
+The wishlist must:
+
+- Add products correctly.
+- Remove products correctly.
+- Preserve correct product references.
+- Avoid duplicate product entries where appropriate.
+- Link back to the correct product page.
+
+9.2 SEARCH
+
+The search must allow customers to search the catalogue.
+
+Search should support relevant product names and categories.
+
+The search must not return incorrectly associated product records.
+
+9.3 FLOATING MOBILE NAVIGATION
+
+Maintain the mobile floating navigation where applicable.
+
+The mobile navigation may contain:
+
+- Home.
+- Search.
+- All Products.
+- Cart.
+
+It must:
+
+- Remain compact.
+- Avoid obstructing content.
+- Be responsive.
+- Be accessible.
+- Follow the three-color system.
+- Avoid overlapping checkout controls.
+- Avoid obstructing product information.
+
+---
+
+SECTION 10 — HAMBURGER MENU AND SITE NAVIGATION
+
+Maintain the hamburger navigation drawer.
+
+It should contain relevant navigation options, including:
+
+- Home.
+- All Products.
+- Categories.
+- Best Sellers.
+- About Us.
+- Contact.
+- FAQs.
+- Policies.
+- Terms.
+- Spin & Win.
+- Admin Login.
+
+Category links must be dynamically managed where appropriate.
+
+The menu must be responsive.
+
+The drawer must close correctly when a navigation item is selected.
+
+Do not create duplicate or broken routes.
+
+The menu must follow the final color system.
+
+---
+
+SECTION 11 — SPIN & WIN FEATURE
+
+Maintain the existing Spin & Win feature.
+
+The feature must be functional and properly managed.
+
+Possible reward categories include:
+
+- 2% reward.
+- 3% reward.
+- No Prize.
+
+These reward categories are based on the previously discussed design.
+
+The Admin Dashboard must allow the admin to:
+
+- Configure rewards.
+- Configure probabilities.
+- Configure validity.
+- Activate or deactivate the feature.
+- Review relevant records.
+
+Reward generation must be controlled securely on the backend/server side where applicable.
+
+Do not rely on frontend-only reward generation.
+
+Do not allow customers to manipulate the reward result through client-side changes.
+
+The feature must follow the final color system.
+
+---
+
+SECTION 12 — ADMIN DASHBOARD
+
+Create or maintain a secure Admin Dashboard.
+
+Admin route:
+
+/admin
+
+The intended admin email is:
+
+divineorganics062@gmail.com
+
+Use proper authentication and secure authorization.
+
+Do not rely solely on frontend email checks.
+
+Use Firebase Authentication and secure backend authorization where appropriate.
+
+12.1 ADMIN PRODUCT MANAGEMENT
+
+Admin must be able to:
+
+- Add products.
+- Edit products.
+- Delete products.
+- Manage SKUs.
+- Manage categories.
+- Manage descriptions.
+- Manage highlights.
+- Manage photos.
+- Manage videos.
+- Manage weight variants.
+- Manage prices.
+- Manage stock.
+- Activate products.
+- Deactivate products.
+- Mark Best Sellers.
+- Manage product ordering.
+
+12.2 MEDIA MANAGEMENT
+
+Admin must be able to manage:
+
+- Hero videos.
+- Hero images.
+- Product photos.
+- Product videos.
+- Category images.
+- Collage images.
+- Promotional banners.
+- Footer media.
+
+The media manager must allow:
+
+- Upload.
+- Preview.
+- Replace.
+- Delete.
+- Manage order where applicable.
+- Verify media association.
+
+12.3 ORDER MANAGEMENT
+
+Admin must be able to view and manage orders where the order workflow supports it.
+
+Order records must preserve:
+
+- Customer details.
+- Product details.
+- SKUs.
+- Weights.
+- Quantities.
+- Price references.
+- Order total.
+- Order status.
+- Order date.
+
+12.4 REVIEW MANAGEMENT
+
+Admin must be able to:
+
+- View reviews.
+- Approve reviews.
+- Reject reviews.
+- Remove reviews.
+- Manage review display.
+
+12.5 WEBSITE SETTINGS
+
+Admin must be able to manage:
+
+- Contact information.
+- WhatsApp.
+- Email.
+- Instagram.
+- Facebook.
+- Announcement bar.
+- Hero media.
+- Brand text.
+- Collage.
+- Categories.
+- Promotional banners.
+- Footer content.
+- Spin & Win.
+- Other relevant website settings.
+
+12.6 BULK PRODUCT MANAGEMENT
+
+Where supported, provide CSV or spreadsheet import.
+
+Bulk import must include:
+
+- Preview.
+- Duplicate detection.
+- SKU validation.
+- Price validation.
+- Weight validation.
+- Category validation.
+- Error reporting.
+
+Do not silently import incorrectly mapped products.
+
+---
+
+SECTION 13 — FIREBASE ARCHITECTURE
+
+The existing project is intended to use Firebase.
+
+Maintain or implement appropriate Firebase integration.
+
+Components may include:
+
+- Firebase Authentication.
+- Firestore.
+- Firebase Storage.
+- Secure backend functions.
+- Firebase security rules.
+
+Possible data structures include:
+
+- Products.
+- Product variants.
+- Categories.
+- Inventory.
+- Reviews.
+- Orders.
+- Admin users.
+- Price history.
+- Price verification.
+- Media.
+- Website settings.
+- Coupons.
+- Spin & Win configuration.
+
+Use a suitable scalable structure.
+
+Ensure security rules are appropriate.
+
+Protect administrative operations.
+
+Protect price and order validation.
+
+Do not expose privileged operations through insecure frontend-only logic.
+
+Do not claim Firebase is configured or connected until the actual configuration, integration and testing have been completed.
+
+Do not invent Firebase credentials.
+
+---
+
+SECTION 14 — CONTACT AND SOCIAL MEDIA DETAILS
+
+Use the following verified intended business details:
+
+Brand: DIVINE ORGANICS
+
+WhatsApp/Mobile:
+
++91 7006804849
+
+Email:
+
+divineorganics062@gmail.com
+
+Instagram handle:
+
+@divineorganics62
+
+Instagram:
+
+https://www.instagram.com/divineorganics62/
+
+Facebook:
+
+https://www.facebook.com/share/1J2BucWHwE/
+
+Country:
+
+India.
+
+Currency:
+
+INR (₹).
+
+The WhatsApp icon must link to the correct WhatsApp destination.
+
+The Instagram icon must link to the correct Instagram URL.
+
+The Facebook icon must link to the provided Facebook link.
+
+Do not replace these details with dummy contact information.
+
+The contact information must be editable through the Admin Dashboard where appropriate.
+
+---
+
+SECTION 15 — ABOUT, FAQ, POLICY AND TERMS PAGES
+
+Maintain or implement:
+
+- About Us.
+- Contact Us.
+- FAQs.
+- Order Policies.
+- Privacy Policy.
+- Terms and Conditions.
+- Other relevant legal and informational pages.
+
+The user may provide final policy text later.
+
+Do not invent legally binding policies and present them as user-approved.
+
+Use editable placeholders where the actual policy content is not yet provided.
+
+These pages must follow the final color system.
+
+---
+
+SECTION 16 — SEO AND PRODUCT DISCOVERY
+
+Maintain appropriate SEO functionality.
+
+Implement where applicable:
+
+- Page titles.
+- Meta descriptions.
+- Product-specific metadata.
+- Category metadata.
+- Clean URLs.
+- Product structured data.
+- Category structured data where appropriate.
+- Open Graph metadata.
+- Image alt text.
+- Sitemap.
+- Search engine indexing controls.
+
+SEO information must remain truthful.
+
+Do not invent certifications, origins, ingredients, prices or other product facts.
+
+---
+
+SECTION 17 — PERFORMANCE AND RESPONSIVE DESIGN
+
+Optimize the website for:
+
+- Mobile.
+- Tablet.
+- Desktop.
+- Different screen sizes.
+- Slow connections where practical.
+
+Use:
+
+- Optimized image sizes.
+- Lazy loading.
+- Appropriate video loading.
+- Responsive image handling.
+- Efficient rendering.
+- Proper component structure.
+- Appropriate loading states.
+
+Do not unnecessarily preload every product image or video.
+
+Do not allow oversized media to make the homepage slow.
+
+Maintain the premium visual design while optimizing performance.
+
+---
+
+SECTION 18 — FINAL WEBSITE COLOR APPLICATION AUDIT
+
+Inspect every page and component.
+
+Confirm:
+
+Backgrounds
+
+- Entire website main background uses Cream #F5E3D8.
+- Homepage background is Cream.
+- Product pages background is Cream.
+- Category pages background is Cream.
+- Cart background is Cream.
+- Checkout background is Cream.
+- Search background is Cream.
+- About and informational page backgrounds are Cream.
+
+Navigation
+
+- Main navigation bar uses Nut Brown #A66A3F.
+- Navigation controls are readable.
+- Icons are appropriately contrasted.
+
+Product Cards
+
+- Product image areas are clean.
+- Product information areas use Forest Green #263D2B.
+- Prices are correct.
+- Weight variants are correct.
+- Product information is correctly associated.
+
+Video Areas
+
+- Video information areas use Forest Green.
+- Video controls use the final color system.
+- Media remains undistorted.
+
+Buttons
+
+- Buy Now uses Nut Brown.
+- Add to Cart uses Nut Brown.
+- Checkout actions use Nut Brown.
+- Load More uses Nut Brown.
+- Other primary clickable actions use Nut Brown.
+
+Icons
+
+- Clickable icons use Nut Brown on appropriate Cream surfaces.
+- Icons are clearly visible on darker surfaces.
+
+Color Consistency
+
+- No old palette remains.
+- No random color themes have been introduced.
+- No white background has replaced the Cream background.
+- No unrelated accent theme has been introduced.
+
+---
+
+SECTION 19 — FINAL FUNCTIONALITY AUDIT
+
+Test the actual website.
+
+Do not merely visually inspect the frontend.
+
+Verify:
+
+- Navigation works.
+- Category carousel works.
+- Hero slider works.
+- Hero media order is correct.
+- Exactly four videos and four images are configured.
+- Videos appear before images.
+- Product listing works.
+- Product filters work.
+- Product sorting works.
+- Load More works.
+- Product pages open correctly.
+- Product images are correct.
+- SKU associations are correct.
+- Weight variants work.
+- Prices update correctly.
+- Price verification workflow works.
+- Unverified prices are not published.
+- Add to Cart works.
+- Cart quantities work.
+- Cart totals are correct.
+- Checkout validation works.
+- WhatsApp order message contains correct order details.
+- Wishlist works where applicable.
+- Search works.
+- Admin authorization works.
+- Admin product management works.
+- Admin media management works.
+- Admin price verification works.
+- Admin order management works where implemented.
+- Reviews are properly controlled.
+- Spin & Win is secure.
+- Firebase integration works where configured.
+- Responsive mobile layout works.
+- Responsive desktop layout works.
+- No major errors or broken links exist.
+
+---
+
+SECTION 20 — FINAL DEVELOPMENT INSTRUCTIONS
+
+Carefully inspect the existing website project before making changes.
+
+Identify:
+
+- Existing components.
+- Existing routes.
+- Existing data.
+- Existing product catalogue.
+- Existing Firebase configuration.
+- Existing admin functionality.
+- Existing media.
+- Existing design system.
+
+Then apply the corrections systematically.
+
+Do not remove approved functionality.
+
+Do not create unnecessary duplicate components.
+
+Do not invent missing catalogue data.
+
+Do not fabricate prices.
+
+Do not mix products.
+
+Do not publish unverified prices.
+
+Do not claim that features are functional without testing them.
+
+If any required feature cannot be implemented because of missing configuration, credentials, data or permissions, report the exact limitation.
+
+Maintain a clean, premium, natural, elegant and modern DIVINE ORGANICS website.
+
+FINAL COLOR SYSTEM:
+
+CREAM #F5E3D8 = MAIN WEBSITE BACKGROUND.
+
+FOREST GREEN #263D2B = PRODUCT CARDS, VIDEO INFORMATION AREAS AND PRIMARY CONTENT SURFACES.
+
+NUT BROWN #A66A3F = NAVIGATION BAR, BUTTONS, CLICKABLE ICONS AND INTERACTIVE ELEMENTS.
+
+FINAL HERO SLIDER:
+
+4 VIDEOS FOLLOWED BY 4 IMAGES.
+
+TOTAL: 8 MEDIA ITEMS.
+
+FINAL WEBSITE PURPOSE:
+
+A premium, responsive, functional, secure and scalable natural-products e-commerce website for DIVINE ORGANICS, designed for Indian customers and built around the brand's final three-color system and verified product catalogue.

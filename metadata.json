@@ -1,0 +1,6 @@
+{
+  "name": "DIVINE ORGANICS",
+  "description": "Premium Kashmir-inspired natural products e-commerce store offering dry fruits, nuts, saffron, honey, spices, herbs, oils, and curated gift collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

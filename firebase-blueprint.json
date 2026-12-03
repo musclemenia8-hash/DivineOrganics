@@ -1,0 +1,255 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator identity record",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "role": { "type": "string", "enum": ["admin", "owner"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "createdAt"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Product catalogue category for Divine Organics",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 120, "pattern": "^[a-z0-9\\-]+$" },
+        "description": { "type": "string", "maxLength": 500 },
+        "imageUrl": { "type": "string", "maxLength": 1500 },
+        "iconUrl": { "type": "string", "maxLength": 1500 },
+        "order": { "type": "number" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "slug", "order", "active", "createdAt", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Scalable SKU-keyed Divine Organics product with 5 media slots and weight variants",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sku": { "type": "string", "minLength": 3, "maxLength": 40, "pattern": "^[A-Z0-9\\-]+$" },
+        "serial": { "type": "number" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 180, "pattern": "^[a-z0-9\\-]+$" },
+        "categoryId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "categoryName": { "type": "string", "maxLength": 120 },
+        "categorySlug": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 4000 },
+        "shortDescription": { "type": "string", "maxLength": 400 },
+        "highlights": { "type": "array" },
+        "specifications": { "type": "object" },
+        "ingredients": { "type": "string", "maxLength": 1000 },
+        "origin": { "type": "string", "maxLength": 200 },
+        "images": { "type": "object" },
+        "videoUrl": { "type": "string", "maxLength": 1500 },
+        "variants": { "type": "array" },
+        "status": { "type": "string", "enum": ["active", "draft"] },
+        "availability": { "type": "string", "enum": ["in_stock", "out_of_stock", "enquiry_only"] },
+        "isBestSeller": { "type": "boolean" },
+        "bestSellerBadgeText": { "type": "string", "maxLength": 40 },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["sku", "name", "slug", "categoryId", "categorySlug", "status", "availability", "isBestSeller", "createdAt", "updatedAt"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Moderated customer review linked to Divine Organics or a specific product",
+      "type": "object",
+      "properties": {
+        "customerName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "minLength": 5, "maxLength": 1500 },
+        "productId": { "type": "string", "maxLength": 128 },
+        "productSku": { "type": "string", "maxLength": 40 },
+        "productName": { "type": "string", "maxLength": 180 },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "userId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["customerName", "rating", "comment", "status", "createdAt", "updatedAt"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order record created during Buy Now or Cart WhatsApp checkout",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "mobile": { "type": "string", "minLength": 10, "maxLength": 16, "pattern": "^[+0-9\\s\\-]{10,16}$" },
+        "address": { "type": "string", "minLength": 5, "maxLength": 500 },
+        "city": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "state": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "pinCode": { "type": "string", "minLength": 6, "maxLength": 6, "pattern": "^[1-9][0-9]{5}$" },
+        "items": { "type": "array" },
+        "subtotal": { "type": "number" },
+        "discountAmount": { "type": "number" },
+        "couponCode": { "type": "string", "maxLength": 50 },
+        "paymentMethod": { "type": "string", "enum": ["prepaid", "cod"] },
+        "codFee": { "type": "number" },
+        "total": { "type": "number" },
+        "hasPendingPricing": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["pending_whatsapp", "confirmed", "packed", "shipped", "delivered", "cancelled"] },
+        "channel": { "type": "string", "enum": ["whatsapp_buy_now", "whatsapp_cart"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderNumber", "customerName", "mobile", "address", "city", "state", "pinCode", "items", "subtotal", "total", "status", "channel", "createdAt", "updatedAt"]
+    },
+    "SiteSetting": {
+      "title": "SiteSetting",
+      "description": "Configurable website settings, media slots, policies, and Spin & Win configuration",
+      "type": "object",
+      "properties": {
+        "section": { "type": "string", "maxLength": 60 },
+        "data": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["section", "data", "updatedAt"]
+    },
+    "Coupon": {
+      "title": "Coupon",
+      "description": "Admin-managed or Spin & Win issued promotional coupon",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 4, "maxLength": 40, "pattern": "^[A-Z0-9\\-]+$" },
+        "discountPercent": { "type": "number" },
+        "minOrderAmount": { "type": "number" },
+        "maxUses": { "type": "number" },
+        "usedCount": { "type": "number" },
+        "active": { "type": "boolean" },
+        "expiresAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["code", "discountPercent", "active", "createdAt", "updatedAt"]
+    },
+    "UserPrivateState": {
+      "title": "UserPrivateState",
+      "description": "Authenticated shopper private cart and wishlist persistence",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "wishlistIds": { "type": "array" },
+        "cartItems": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "updatedAt"]
+    },
+    "PriceVerification": {
+      "title": "PriceVerification",
+      "description": "Admin price verification queue item extracted from uploaded price sources",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "maxLength": 128 },
+        "sku": { "type": "string", "maxLength": 40 },
+        "productName": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "variantLabel": { "type": "string", "maxLength": 120 },
+        "weight": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "existingPrice": { "type": ["number", "null"] },
+        "proposedPrice": { "type": ["number", "null"] },
+        "proposedMrp": { "type": ["number", "null"] },
+        "sourceName": { "type": "string", "maxLength": 200 },
+        "sourceType": { "type": "string", "enum": ["image", "pdf", "csv", "text", "manual"] },
+        "sourcePreviewUrl": { "type": "string", "maxLength": 1500 },
+        "extractedRawText": { "type": "string", "maxLength": 2000 },
+        "conflictReason": { "type": "string", "maxLength": 1000 },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Pending Analysis",
+            "Product Identified",
+            "Weight Identified",
+            "Price Extracted",
+            "Cross-Verification Pending",
+            "Conflict Detected",
+            "Manual Verification Required",
+            "Verified",
+            "Approved for Publishing",
+            "Published"
+          ]
+        },
+        "confidence": { "type": "number" },
+        "reviewedBy": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["sku", "productName", "variantLabel", "weight", "sourceName", "sourceType", "status", "createdAt", "updatedAt"]
+    },
+    "PriceHistory": {
+      "title": "PriceHistory",
+      "description": "Immutable price approval and publishing audit trail",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "maxLength": 128 },
+        "sku": { "type": "string", "maxLength": 40 },
+        "productName": { "type": "string", "maxLength": 180 },
+        "variantName": { "type": "string", "maxLength": 120 },
+        "weight": { "type": "string", "maxLength": 80 },
+        "previousPrice": { "type": ["number", "null"] },
+        "newPrice": { "type": ["number", "null"] },
+        "source": { "type": "string", "maxLength": 250 },
+        "approvalStatus": { "type": "string", "enum": ["Approved & Published", "Manual Update", "Rejected"] },
+        "adminEmail": { "type": "string", "maxLength": 200 },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "sku", "productName", "variantName", "weight", "source", "approvalStatus", "adminEmail", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Trusted admin UID registry"
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Dynamic product categories"
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "SKU-keyed product catalogue"
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Customer reviews with moderation status"
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer WhatsApp orders (PII protected)"
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSetting" },
+      "description": "Website settings (storefront, media, spinWin, policies)"
+    },
+    "/coupons/{couponId}": {
+      "schema": { "$ref": "#/entities/Coupon" },
+      "description": "Discount coupons managed by admin"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateState" },
+      "description": "Per-user private wishlist and cart state"
+    },
+    "/priceVerifications/{verificationId}": {
+      "schema": { "$ref": "#/entities/PriceVerification" },
+      "description": "Admin price verification queue"
+    },
+    "/priceHistory/{historyId}": {
+      "schema": { "$ref": "#/entities/PriceHistory" },
+      "description": "Immutable admin price audit trail"
+    }
+  }
+}
